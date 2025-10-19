@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #004d40; /* Verde escuro */
+    border-bottom: 2px solid #004d40;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+/* Estilo para campos editáveis (visualização) */
+.editavel, textarea {
+    border: 1px solid #ccc;
+    padding: 5px;
+    background-color: #fff;
+    min-height: 1.2em; /* Altura mínima para div/span editável */
+    display: inline-block;
+    min-width: 50px;
+}
+
+/* Estilo quando o usuário está editando */
+.editavel:focus, textarea:focus {
+    outline: 2px solid #00897b; /* Borda de foco para indicar edição */
+    background-color: #e0f2f1;
+}
+
+/* Header */
+header {
+    margin-bottom: 20px;
+}
+
+.info-basica label {
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.info-basica span {
+    margin-right: 30px;
+}
+
+/* Atributos */
+.grade-atributos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.atributo {
+    background-color: #e0f2f1;
+    padding: 10px;
+    border-radius: 5px;
+    width: 150px;
+    text-align: center;
+}
+
+.atributo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.atributo .valor {
+    font-size: 1.5em;
+    font-weight: bold;
+    display: block;
+    border: 1px solid #00897b;
+}
+
+/* Listas (Vantagens, etc.) */
+textarea {
+    width: 100%;
+    min-height: 200px;
+    box-sizing: border-box; /* Inclui padding e borda no width total */
+    margin-top: 10px;
+}

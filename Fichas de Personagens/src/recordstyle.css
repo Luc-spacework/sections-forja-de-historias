@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: #00ff00;
+    padding: 20px;
+}
+
+h1, h2 {
+    border-bottom: 2px solid #004d40;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.edit textarea {
+    border: 3px solid #00ff00;
+    padding: 5px;
+    background-color: black;
+    min-height: 1.2em;
+    display: inline-block;
+    min-width: 50px;
+}
+
+.edit:focus, textarea:focus {
+    outline: 2px solid #00ff00;
+    background-color: black;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.info-basic label {
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.info-basic span {
+    margin-right: 30px;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha GURPS Digital</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ficha de Personagem GURPS</h1>
+        <div class="info-basica">
+            <label for="nome">Nome:</label>
+            <span id="nome" class="editavel" data-key="nome" contenteditable="true">Meu Personagem</span>
+            
+            <label for="jogador">Jogador:</label>
+            <span id="jogador" class="editavel" data-key="jogador" contenteditable="true">Seu Nome</span>
+
+            <label for="pontos-total">Pontos:</label>
+            <span id="pontos-total" class="editavel" data-key="pontos-total" contenteditable="true">250</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="atributos">
+            <h2>Atributos Básicos</h2>
+            <div class="grade-atributos">
+                <div class="atributo">
+                    <label>ST (Força):</label>
+                    <span class="valor editavel" data-key="st" contenteditable="true">10</span>
+                </div>
+                <div class="atributo">
+                    <label>DX (Destreza):</label>
+                    <span class="valor editavel" data-key="dx" contenteditable="true">10</span>
+                </div>
+                <div class="atributo">
+                    <label>IQ (Inteligência):</label>
+                    <span class="valor editavel" data-key="iq" contenteditable="true">10</span>
+                </div>
+                <div class="atributo">
+                    <label>HT (Vigor):</label>
+                    <span class="valor editavel" data-key="ht" contenteditable="true">10</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="caracteristicas-secundarias">
+            <h2>Características Secundárias</h2>
+            <div class="secundaria">
+                <label>Pontos de Vida (PV):</label>
+                <span class="valor editavel" data-key="pv" contenteditable="true">10</span>
+            </div>
+            <div class="secundaria">
+                <label>Pontos de Fadiga (PF):</label>
+                <span class="valor editavel" data-key="pf" contenteditable="true">10</span>
+            </div>
+            </section>
+
+        <section class="listas">
+            <h2>Vantagens e Desvantagens</h2>
+            <textarea id="vantagens-desvantagens" data-key="vantagens-desvantagens" placeholder="Liste Vantagens e Desvantagens (e Peculiaridades)"></textarea>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
